@@ -1,0 +1,64 @@
+{
+  "gate": {
+    "iou": 0.8,
+    "area_rel_err": 0.15,
+    "ms_per_case": 20
+  },
+  "candidates": [
+    {
+      "name": "v1-1-epoch",
+      "version": "9fd9ddf7831e",
+      "val": {
+        "mae": 0.042996689677238464,
+        "iou": 0.7338996606043132,
+        "area_rel_err": 0.1913080290158755,
+        "ms_per_case": 1.0589931899994554,
+        "pressure_rel_err": 0.520693838596344
+      },
+      "promoted": false,
+      "decision": "rejected: iou=0.7339 fails gate 0.8"
+    },
+    {
+      "name": "v2-7-epochs",
+      "version": "f9a7cecce9f3",
+      "val": {
+        "mae": 0.018869809806346893,
+        "iou": 0.8745480739965954,
+        "area_rel_err": 0.05898463972693294,
+        "ms_per_case": 1.748356564999085,
+        "pressure_rel_err": 0.1916993260383606
+      },
+      "promoted": true,
+      "decision": "promoted f9a7cecce9f3 (previous: None)"
+    }
+  ],
+  "production": "f9a7cecce9f3",
+  "test_in_distribution": {
+    "mae": 0.021528875455260277,
+    "iou": 0.8667382692610289,
+    "area_rel_err": 0.06785628311316107,
+    "ms_per_case": 1.3397436499985815,
+    "pressure_rel_err": 0.17312435805797577
+  },
+  "test_rough_rock_ood": {
+    "mae": 0.049928225576877594,
+    "iou": 0.6947058423631947,
+    "area_rel_err": 0.10559504960428232,
+    "ms_per_case": 1.3422948099992027,
+    "pressure_rel_err": 0.5999207496643066
+  },
+  "physics_ms_per_case": 24.808731299999636,
+  "monitoring": {
+    "threshold_rel_residual": 0.4706871807575226,
+    "test_in_distribution": {
+      "alert_rate": 0.055,
+      "iou_flagged": 0.8543564798060248,
+      "iou_not_flagged": 0.8674589025097329
+    },
+    "test_rough_rock_ood": {
+      "alert_rate": 0.5225,
+      "iou_flagged": 0.6863430389843302,
+      "iou_not_flagged": 0.7038567633379731
+    }
+  }
+}
